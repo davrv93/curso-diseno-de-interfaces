@@ -4,14 +4,14 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Tres sesiones en vivo para diseñar interfaces que la gente usa sin preguntar: jerarquía, tipografía, espacio y color con criterio; componentes con todos sus estados y un prototipo que se recorre; y el paso del diseño al código con tokens, responsive y accesibilidad, con un agente de IA al lado que propone variantes y escribe el CSS. Martes 17 y 24 de noviembre y 1 de diciembre de 2026, de 9:15 a 10:45 p. m. (Lima).
 
-**3 sesiones** · 2 dictadas · 2 con grabación · 1 con video resumen
+**3 sesiones** · 2 dictadas · 2 con grabación · 2 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
 | 1 | Grupo 1 | mar 17 nov 2026, 9:15 p. m. | [Sesión 1 · Fundamentos que se ven: jerarquía, tipografía, espacio y color](#di-01) | [▶ ver](https://us06web.zoom.us/rec/share/BMxA_ma336t-hzdVZ85igDXYc6mgvYnRG_zqRu-y_Z5FkHQmdXrGzXY5gCK2Wfo.OtmpF19P5PdVo9jz?pwd=DK67mg5Xvv_aELeqGAAAIAAAAGOV87RvOXEv-0CpFBBeZu_BbeSImi4afXwlYYyE7Zx4UmzETzWPiQC2e4NOehrqGDAwMDAwNA) | 1 |
-| 2 | Grupo 1 | mar 24 nov 2026, 9:15 p. m. | [Sesión 2 · Componentes, estados y flujos: el prototipo que se recorre](#di-02) | [▶ ver](https://us06web.zoom.us/rec/share/kY1gkWdtSC6rEPAz3hwvl6RtC-Abxdsis02KjQZeA4qOfu7oBVnGXhKgN6Wqa9Fo.VWMHeqcya7leQ7pt?pwd=DOXdu4CfGbs_gsvtLwAAIAAAAFmD0XnNT75nGDPtHN71O92oLZI2ATfNVTKGCvPV5nVQfO1wPEYGlC9MFuPifEhZtTAwMDAwNA) | — |
+| 2 | Grupo 1 | mar 24 nov 2026, 9:15 p. m. | [Sesión 2 · Componentes, estados y flujos: el prototipo que se recorre](#di-02) | [▶ ver](https://us06web.zoom.us/rec/share/kY1gkWdtSC6rEPAz3hwvl6RtC-Abxdsis02KjQZeA4qOfu7oBVnGXhKgN6Wqa9Fo.VWMHeqcya7leQ7pt?pwd=DOXdu4CfGbs_gsvtLwAAIAAAAFmD0XnNT75nGDPtHN71O92oLZI2ATfNVTKGCvPV5nVQfO1wPEYGlC9MFuPifEhZtTAwMDAwNA) | 1 |
 | 3 | Grupo 1 | mar 1 dic 2026, 9:15 p. m. | [Sesión 3 · Del diseño al código: tokens, responsive y accesibilidad](#di-03) | próxima | — |
 
 <a id="di-01"></a>
@@ -44,6 +44,9 @@ Lo que aprendes:
 - Probar el prototipo con tres personas, con una tarea y un cronómetro, y anotar dónde dudan
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/kY1gkWdtSC6rEPAz3hwvl6RtC-Abxdsis02KjQZeA4qOfu7oBVnGXhKgN6Wqa9Fo.VWMHeqcya7leQ7pt?pwd=DOXdu4CfGbs_gsvtLwAAIAAAAFmD0XnNT75nGDPtHN71O92oLZI2ATfNVTKGCvPV5nVQfO1wPEYGlC9MFuPifEhZtTAwMDAwNA) · código `R^*Ea9f5`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-diseno-de-interfaces/releases/download/videos/di-02-resumen-1min.mp4)
 
 🖥️ **Escenas de la clase en vivo:** [diseno-interfaces/live/di-02/](diseno-interfaces/live/di-02/)
 
